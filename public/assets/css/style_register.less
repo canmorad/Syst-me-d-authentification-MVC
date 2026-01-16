@@ -1,0 +1,123 @@
+@white: #ffffff;
+@border: rgba(255,255,255,0.6);
+@bg: #0f172a;
+
+* {
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+}
+
+body {
+    margin: 0;
+    background: @bg;
+}
+
+.page-inscription {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carte-inscription {
+    width: 460px;
+    padding: 35px;
+    border-radius: 20px;
+    border: 2px solid @border;
+    backdrop-filter: blur(10px);
+}
+
+.titre-inscription {
+    text-align: center;
+    color: @white;
+    font-family: "Kranky", cursive;
+    margin-bottom: 20px;
+}
+
+.groupe-champ {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 15px;
+
+    label {
+        color: @white;
+        font-size: 14px;
+    }
+
+    .error {
+        color: #ef4444;
+        font-size: 12px;
+        min-height: 14px;
+    }
+}
+
+.champ-icone {
+    position: relative;
+
+    input,
+    select {
+        width: 100%;
+        height: 46px;
+        background: transparent;
+        border: 2px solid @border;
+        border-radius: 8px;
+        color: @white;
+        padding-left: 42px;
+        outline: none;
+
+        &:focus {
+            border-color: @white;
+        }
+    }
+
+    select option {
+        color: #000;
+    }
+
+    .icone {
+        position: absolute;
+        top: 50%;
+        left: 14px;
+        transform: translateY(-50%);
+        color: @white;
+    }
+}
+
+.bouton-principal {
+    width: 100%;
+    height: 46px;
+    border-radius: 30px;
+    border: none;
+    background: @white;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+        background: #e5e7eb;
+    }
+}
+
+.texte-connexion {
+    text-align: center;
+    margin-top: 15px;
+    color: @white;
+    font-size: 14px;
+
+    a {
+        color: @white;
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .carte-inscription {
+        width: 90%;
+        border: none;
+    }
+}

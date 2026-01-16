@@ -1,0 +1,98 @@
+body {
+  margin: 0;
+  font-family: "Work Sans", sans-serif;
+  background: #0f172a;
+  box-sizing: border-box;
+}
+* {
+  box-sizing: border-box;
+}
+.page-connexion {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.carte-connexion {
+  width: 450px;
+  padding: 35px;
+  border-radius: 18px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(8px);
+}
+.formulaire-authentification {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 22px;
+}
+.titre-authentification {
+  text-align: center;
+  color: #ffffff;
+  font-size: 26px;
+  font-family: "Kranky", cursive;
+}
+.groupe-champ {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.groupe-champ label {
+  color: #ffffff;
+  font-size: 14px;
+}
+.champ-icone {
+  position: relative;
+}
+.champ-icone input {
+  width: 100%;
+  height: 46px;
+  border-radius: 8px;
+  background: transparent;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+  color: #ffffff;
+  outline: none;
+  padding: 0 10px 0 10px;
+}
+.champ-icone input:focus {
+  border-color: #ffffff;
+}
+.champ-icone .icone {
+  position: absolute;
+  top: 50%;
+  left: 14px;
+  transform: translateY(-50%);
+  color: #ffffff;
+  font-size: 16px;
+}
+.bouton-principal {
+  height: 46px;
+  border-radius: 30px;
+  border: none;
+  background: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+.bouton-principal:hover {
+  background: #e5e7eb;
+}
+.texte-inscription {
+  text-align: center;
+  font-size: 14px;
+  color: #ffffff;
+}
+.texte-inscription a {
+  color: #ffffff;
+  font-weight: 600;
+  text-decoration: none;
+}
+.texte-inscription a:hover {
+  text-decoration: underline;
+}
+/* Responsive */
+@media (max-width: 480px) {
+  .carte-connexion {
+    width: 90%;
+    border: none;
+  }
+}

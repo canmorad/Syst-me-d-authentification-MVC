@@ -1,0 +1,119 @@
+@couleur-principale: #ffffff;
+@couleur-bordure: rgba(255, 255, 255, 0.5);
+@couleur-fond: transparent;
+
+body {
+    margin: 0;
+    font-family: "Work Sans", sans-serif;
+    background: #0f172a;
+    box-sizing: border-box;
+}
+
+*{
+    box-sizing: border-box;
+}
+
+.page-connexion {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.carte-connexion {
+    width: 450px;
+    padding: 35px;
+    border-radius: 18px;
+    border: 2px solid @couleur-bordure;
+    backdrop-filter: blur(8px);
+}
+
+.formulaire-authentification {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 22px;
+}
+
+.titre-authentification {
+    text-align: center;
+    color: @couleur-principale;
+    font-size: 26px;
+    font-family: "Kranky", cursive;
+}
+
+.groupe-champ {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+
+    label {
+        color: @couleur-principale;
+        font-size: 14px;
+    }
+}
+
+.champ-icone {
+    position: relative;
+
+    input {
+        width: 100%;
+        height: 46px;
+        border-radius: 8px;
+        background: @couleur-fond;
+        border: 2px solid @couleur-bordure;
+        color: @couleur-principale;
+        outline: none;
+        padding: 0 10px 0 10px;
+
+        &:focus {
+            border-color: @couleur-principale;
+        }
+    }
+
+    .icone {
+        position: absolute;
+        top: 50%;
+        left: 14px;
+        transform: translateY(-50%);
+        color: @couleur-principale;
+        font-size: 16px;
+    }
+}
+
+.bouton-principal {
+    height: 46px;
+    border-radius: 30px;
+    border: none;
+    background: @couleur-principale;
+    font-weight: 600;
+    cursor: pointer;
+
+    &:hover {
+        background: #e5e7eb;
+    }
+}
+
+.texte-inscription {
+    text-align: center;
+    font-size: 14px;
+    color: @couleur-principale;
+
+    a {
+        color: @couleur-principale;
+        font-weight: 600;
+        text-decoration: none;
+
+        &:hover {
+            text-decoration: underline;
+        }
+    }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .carte-connexion {
+        width: 90%;
+        border: none;
+    }
+}
